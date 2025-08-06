@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Passx</div>
+       <ul>
+        <li> home </li>
+        <li> about </li>
+        <li> contact </li>
+       </ul>
+    </nav>
+    <div class="container">
+        <nav>
+            <h1> Password Manager</h1>
+            <p> Welcome to Password Manager!
+                Your security and peace of mind are our top priorities. With us, you can securely store, manage, and generate strong passwords for all your accounts—effortlessly. Stay safe online, access your passwords with ease, and take control of your digital security !
+                
+                Start securing your online life with just a click.
+                
+                </p>
+            <h2> Your password </h2>  
+            <table>
+                <tr>
+                    <td> WEB </td>
+                    <td> USERNAME </td>
+                    <td> PASSWORD </td>
+                    <td> OTHERS </td>
+                </tr>
+                <tr>
+                    <td> FACEBOOK </td>
+                    <td> VISHAL PANDIT </td>
+                    <td> @123456 </td>
+                </tr>
+            </table>  
+            <H2> Add a password </H2>
+            <Form action="/submit" method="post">
+                <!-- for text input form the user  -->
+
+                <label for="USERNAME">Username :</label>
+                <input type="text" id="USERNAME" name="USERNAME" required>
+                <br>
+                <!-- password input  -->
+
+                <label for="password"> Password :</label>
+                <input type="password" id="password" name="password" required><br>
+
+                <!-- submit  -->
+
+                <button class="submit"type="submit"> SUBMIT </button>
+            </Form>
+        </nav>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
